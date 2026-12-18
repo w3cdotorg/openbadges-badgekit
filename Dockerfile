@@ -1,4 +1,4 @@
-FROM node:26-alpine
+FROM node:26.15.1-alpine
 RUN apk add --no-cache git
 WORKDIR /app
 COPY package.json package-lock.json ./
